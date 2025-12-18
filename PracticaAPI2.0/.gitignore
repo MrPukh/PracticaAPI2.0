@@ -1,0 +1,7 @@
+﻿bin/
+obj/
+.vs/
+*.db
+logs/
+uploads/
+appsettings.json
